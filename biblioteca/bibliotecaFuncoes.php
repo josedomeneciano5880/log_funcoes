@@ -2,26 +2,26 @@
 
 namespace conversor;{
 
-    function dolarparareal($valor, $cotacao){
-        return $valor * $cotacao;
+    function dolarParaReal($dolar, $real, $conv){
+        return $conv = $real * $dolar;
     }
 
-    function europarareal($valor, $cotacao){
-        return $valor * $cotacao;
+    function euroParaReal($euro, $real, $conv){
+        return $conv = $euro * $real;
     }
 
-    function pesoparareal($valor, $cotacao){
-        return $valor * $cotacao;
+    function pesoParaReal($peso, $real, $conv){
+        return  $conv = $peso * $real;
     }
 
-    function libraparareal($valor, $cotacao){
-        return $valor * $cotacao;
+    function libraParaReal($libra, $real, $conv){
+        return $conv = $libra * $real;
     }
 
-    function ieneparareal($valor, $cotacao){
-        return $valor * $cotacao; 
+    function ieneParaReal($iene, $real, $conv){
+        return $conv = $iene * $real;
     }
-} 
+}
 
 namespace geometria;{
 
